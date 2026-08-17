@@ -9,7 +9,7 @@ Estudiante de Ingeniería en Sistemas Computacionales en la UDLAP 🎓 | Constru
 ## 🧠 Sobre mí
 
 - 🎓 Cursando el 7° semestre de Ing. en Sistemas Computacionales en la **UDLAP** (promedio 8.3)
-- 🚛 Desarrollé **flota-saas**, un sistema completo de gestión de flotillas vehiculares para un negocio real, diseñando yo mismo l
+- 🚛 Desarrollé **flota-saas**, un sistema completo de gestión de flotillas vehiculares para un negocio real, diseñando yo mismo 
 - 🔌 También me interesa el diseño digital: construí un sistema de estacionamiento con **FPGA y Verilog**
 - 🌱 Actualmente aprendiendo **Spring Boot** y **Node.js**
 - 🌍 Inglés nivel B2
@@ -51,8 +51,6 @@ Estudiante de Ingeniería en Sistemas Computacionales en la UDLAP 🎓 | Constru
 ### 🚛 [flota-saas](https://github.com/blues182/flota-saas)
 Sistema SaaS para administrar flotillas de hasta 20 vehículos: inventario de unidades, control de cambios de aceite, vencimiento de licencias, mantenimientos futuros y balance general. Diseñé la base de datos en PostgreSQL y desarrollé la lógica de negocio en TypeScript.
 
-### ♟️ [juego-estrategia](https://github.com/blues182/juego-estrategia)
-Juego de estrategia web por ticks inspirado en juegos de gran estrategia histórica.
 
 ### 🏛️ Sistema de reservas de salones
 Aplicación desarrollada en equipo con Python (Tkinter) y MariaDB para gestionar la reserva de salones de una institución educativa, con despliegue en Docker.
