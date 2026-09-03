@@ -1,76 +1,72 @@
-<h1 align="center">¡Hola! Soy Alejandro 👋</h1>
+<h1 align="center">Hola, soy Alejandro Cisneros 👋</h1>
+
+<h3 align="center">Estudiante de Ingeniería en Sistemas Computacionales · Desarrollador de software</h3>
 
 <p align="center">
-Estudiante de Ingeniería en Sistemas Computacionales en la UDLAP 🎓 | Construyendo software de extremo a extremo, desde bases de datos hasta interfaces
+  Construyo soluciones de extremo a extremo: desde el diseño de bases de datos y la lógica de negocio hasta interfaces funcionales.
 </p>
 
-<br>
+<p align="center">
+  <a href="https://www.linkedin.com/in/alejandro-cisneros-6aab61368/">
+    <img src="https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn de Alejandro" />
+  </a>
+  <a href="mailto:aleclahs88@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contacto-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo de Alejandro" />
+  </a>
+</p>
 
-## 🧠 Sobre mí
+---
 
-- 🎓 Cursando el 7° semestre de Ing. en Sistemas Computacionales en la **UDLAP** (promedio 8.3)
-- 🚛 Desarrollé **flota-saas**, un sistema completo de gestión de flotillas vehiculares para un negocio real, diseñando yo mismo 
-- 🔌 También me interesa el diseño digital: construí un sistema de estacionamiento con **FPGA y Verilog**
-- 🌱 Actualmente aprendiendo **Spring Boot** y **Node.js**
-- 🌍 Inglés nivel B2
-- 💼 Buscando **empleo o prácticas profesionales** donde pueda seguir creciendo como desarrollador
+### Sobre mí
 
-<br>
+- 🎓 Estudio **Ingeniería en Sistemas Computacionales en la UDLAP**.
+- 💻 Me interesa el desarrollo backend, las bases de datos y la construcción de productos completos.
+- 🚛 Desarrollé una solución SaaS para la operación de una flotilla real, con inventario, mantenimientos, alertas y control financiero.
+- 🔌 También exploro sistemas digitales; he diseñado lógica de control con **FPGA y Verilog**.
+- 🌱 Actualmente profundizo en **Spring Boot** y **Node.js**.
+- 🌎 Inglés **B2**.
+- 🤝 Estoy abierto a **prácticas profesionales y oportunidades junior** en desarrollo de software.
 
-## 🛠️ Stack Tecnológico
+### Tecnologías
 
 **Lenguajes**
 
-![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Verilog](https://img.shields.io/badge/-Verilog-005F8C?style=flat-square)
+![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Verilog](https://img.shields.io/badge/Verilog-005F8C?style=flat-square)
 
-**Bases de datos**
+**Backend y datos**
 
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/-MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
 
 **Herramientas**
 
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-**Aprendiendo**
+### Proyectos destacados
 
-![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+| Proyecto | Descripción | Tecnologías |
+| --- | --- | --- |
+| 🚛 **Gestión de flotillas** | Sistema para administrar hasta 20 vehículos: inventario, servicios, vencimientos, próximos mantenimientos y balance general. Desarrollado para una operación real. | TypeScript · PostgreSQL |
+| 🏛️ [**Gestión de horarios y salones**](https://github.com/blues182/basesproyecto) | Aplicación CLI para gestionar salones, cursos, periodos, horarios y reservaciones, con un entorno reproducible mediante contenedores. | Java · MariaDB · Docker |
+| 🗺️ [**Comparación de algoritmos de rutas**](https://github.com/blues182/comparacion-algoritmos-grafos) | Implementación y análisis experimental de Dijkstra, A* y Dijkstra bidireccional sobre grafos ponderados. | Python · Algoritmos · Visualización de datos |
 
-<br>
+### Ahora mismo
 
-## 🚀 Proyectos destacados
-
-### 🚛 [flota-saas](https://github.com/blues182/flota-saas)
-Sistema SaaS para administrar flotillas de hasta 20 vehículos: inventario de unidades, control de cambios de aceite, vencimiento de licencias, mantenimientos futuros y balance general. Diseñé la base de datos en PostgreSQL y desarrollé la lógica de negocio en TypeScript.
-
-
-### 🏛️ Sistema de reservas de salones
-Aplicación desarrollada en equipo con Python (Tkinter) y MariaDB para gestionar la reserva de salones de una institución educativa, con despliegue en Docker.
-
-### 🅿️ Sistema de estacionamiento con FPGA
-Diseño de la lógica de control en Verilog, implementado sobre una FPGA.
-
-<br>
-
-## 📫 Contacto
-
-- ✉️ aleclahs88@gmail.com
-- 💻 [github.com/blues182](https://github.com/blues182)
-
-<br>
+```text
+📚 Aprendiendo     Spring Boot y Node.js
+🧩 Construyendo    Aplicaciones respaldadas por bases de datos
+🎯 Buscando        Prácticas profesionales u oportunidades junior
+```
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=blues182&show_icons=true&theme=tokyonight&hide_border=true" alt="Estadísticas de GitHub de Alejandro" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=blues182&theme=tokyonight&hide_border=true" alt="Racha de GitHub de Alejandro" />
+  <i>Gracias por visitar mi perfil. Si algún proyecto te interesa, conversemos.</i>
 </p>
