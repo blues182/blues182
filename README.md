@@ -19,12 +19,13 @@
 
 ### Sobre mí
 
-- 🎓 Estudio **Ingeniería en Sistemas Computacionales en la UDLAP**.
-- 💻 Me interesa el desarrollo backend, las bases de datos y la construcción de productos completos.
+- 🎓 Estudio **Ingeniería en Sistemas Computacionales en la UDLAP** (7.º semestre concluido).
+- 🏢 Fundé **[Cisnexa Software](https://cisnexa.com)**: sistemas a la medida para pequeños negocios, con un cliente en producción desde septiembre de 2026.
+- 💻 Me interesa el desarrollo backend, las bases de datos, los compiladores y la construcción de productos completos.
 - 🚛 Desarrollé una solución SaaS para la operación de una flotilla real, con inventario, mantenimientos, alertas y control financiero.
 - 🔌 También exploro sistemas digitales; he diseñado lógica de control con **FPGA y Verilog**.
-- 🌱 Actualmente profundizo en **Spring Boot** y **Node.js**.
-- 🌎 Inglés **B2**.
+- 🌐 Portafolio: **[alejandro.cisnexa.com](https://alejandro.cisnexa.com)**.
+- 🌎 Inglés **B1**.
 - 🤝 Estoy abierto a **prácticas profesionales y oportunidades junior** en desarrollo de software.
 
 ### Tecnologías
@@ -40,30 +41,37 @@
 
 **Backend y datos**
 
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
 
 **Herramientas**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 ### Proyectos destacados
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
-| 🚛 **Gestión de flotillas** | Sistema para administrar hasta 20 vehículos: inventario, servicios, vencimientos, próximos mantenimientos y balance general. Desarrollado para una operación real. | TypeScript · PostgreSQL |
+| ⚙️ [**Compilador MiniLang**](https://github.com/blues182/minilang-energy-race) | Compilador de un lenguaje imperativo con tipos a código de tres direcciones (TAC), con intérprete, editor modal en terminal y la demo *Drone Harvest*. Proyecto final de Teoría de la Computación. | C++17 · CMake · ncurses |
+| 💄 **Operación para una marca de cosméticos** | Inventarios, compras, ventas, producción con costeo y tablero de indicadores para un cliente de Cisnexa. En producción desde septiembre de 2026. | Next.js · TypeScript · Prisma · PostgreSQL |
+| 🚛 **Gestión de flotillas** | Sistema para administrar hasta 20 vehículos: inventario, servicios, vencimientos, próximos mantenimientos y balance general. En uso diario en una empresa de transporte real. | Next.js · TypeScript · PostgreSQL |
+| 📊 **Conciliación de almacén (CFE)** | Scripts que cruzan reportes de SAP y llenan el formato de Excel de la conciliación mensual de bajas, separando lo que necesita revisión humana. | Python · openpyxl |
 | 🏛️ [**Gestión de horarios y salones**](https://github.com/blues182/basesproyecto) | Aplicación CLI para gestionar salones, cursos, periodos, horarios y reservaciones, con un entorno reproducible mediante contenedores. | Java · MariaDB · Docker |
 | 🗺️ [**Comparación de algoritmos de rutas**](https://github.com/blues182/comparacion-algoritmos-grafos) | Implementación y análisis experimental de Dijkstra, A* y Dijkstra bidireccional sobre grafos ponderados. | Python · Algoritmos · Visualización de datos |
 
 ### Ahora mismo
 
 ```text
-📚 Aprendiendo     Spring Boot y Node.js
-🧩 Construyendo    Aplicaciones respaldadas por bases de datos
+🧩 Construyendo    Cobros en abonos con CoDi (Hackatón México 2026)
+💼 Trabajando en   Sistemas a la medida con Cisnexa Software
 🎯 Buscando        Prácticas profesionales u oportunidades junior
 ```
 
